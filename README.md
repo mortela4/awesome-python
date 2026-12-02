@@ -29,9 +29,9 @@ Inspired by [awesome-php](https://github.com/ziadoz/awesome-php).
     - [Database Drivers](#database-drivers)
     - [Database](#database)
     - [Date and Time](#date-and-time)
-    - [Debugging Tools](#debugging-tools)
+    - [Debugging ](#debugging-)
     - [Deep Learning](#deep-learning)
-    - [DevOps Tools](#devops-tools)
+    - [DevOps ](#devops-)
     - [Distributed Computing](#distributed-computing)
     - [Distribution](#distribution)
     - [Documentation](#documentation)
@@ -108,7 +108,7 @@ Inspired by [awesome-php](https://github.com/ziadoz/awesome-php).
     - [Newsletters](#newsletters)
     - [Podcasts](#podcasts)
     - [Online Books](#py-books)
-- [Tools](#tools)
+- [](#)
     - [Testing](#testing) 
     - [Project Scaffolding](#project-setup) 
     - [Code Analysis](#code-analysis)
@@ -116,7 +116,7 @@ Inspired by [awesome-php](https://github.com/ziadoz/awesome-php).
     - [Modeling](#modeling)
     - [Low-Code](#low-code)
     - [No-Code](#no-code)
-    - [Documentation Tools](#autodoc)
+    - [Documentation ](#autodoc)
 - [Contributing](#contributing)
 
 ---
@@ -1162,6 +1162,7 @@ Metaprogramming, templating and 'higher-order' functions.
     * [green](https://github.com/CleanCut/green) - A clean, colorful test runner.
     * [mamba](http://nestorsalceda.github.io/mamba/) - The definitive testing tool for Python. Born under the banner of BDD.
     * [tox](https://tox.readthedocs.io/en/latest/) - Auto builds and tests distributions in multiple Python versions
+    * [Pytest-Glowreport](https://github.com/godhiraj-code/pytest-glow-report) - get gow-report from Pytest.
 * GUI / Web Testing
     * [locust](https://github.com/locustio/locust) - Scalable user load testing tool written in Python.
     * [PyAutoGUI](https://github.com/asweigart/pyautogui) - PyAutoGUI is a cross-platform GUI automation Python module for human beings.
@@ -1241,7 +1242,7 @@ Metaprogramming, templating and 'higher-order' functions.
 * [furl](https://github.com/gruns/furl) - A small Python library that makes parsing and manipulating URLs easy (in a 'functional' way).
 * [purl](https://github.com/codeinthehole/purl) - A simple, immutable URL class with a clean API for interrogation and manipulation.
 * [pyshorteners](https://github.com/ellisonleao/pyshorteners) - A pure Python URL shortening lib.
-* [webargs](https://github.com/marshmallow-code/webargs) - A friendly library for parsing HTTP request arguments with built-in support for popular web frameworks.
+* [webargs](https://github.com/marshmallow-code/webargs) - A friendly library for parsing HTTP request arguments with built-in support for popular web .
 
 ## Video
 
@@ -1309,6 +1310,7 @@ Metaprogramming, templating and 'higher-order' functions.
 ### FastAPI and add-ons
 * [FastAPI-radar](https://github.com/doganarif/fastapi-radar) - Dashboard for FastAPI-metrics and -status.
 * [Air](https://github.com/feldroy/air) - Framework built on top of FastAPI.
+* [FastAPI-RESTly](https://github.com/rjprins/fastapi-restly) - build REST-APIs, fast ...
 
 
 ## Web Frontend-dev
