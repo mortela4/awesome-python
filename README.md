@@ -134,6 +134,7 @@ Covers AI, including neural networks and LLMs.
 * [DendriteSystems](https://github.com/dendrite-systems) - Tools for making AI agents easily (agents for interacting w. websites).
 * [AI-powered presentations]https://github.com/pamelafox/ai-powered-presentation-workflow)
 * [Devon](https://github.com/entropy-research/Devon) - AI pair-programmer
+* [Hermes-agent](https://github.com/nousresearch/hermes-agent) - Same ...
 
 
 ### Neural Networks
