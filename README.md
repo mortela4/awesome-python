@@ -1359,6 +1359,7 @@ Metaprogramming, templating and 'higher-order' functions.
 
 ### uPy-Tools
 * [CircuitPython uploader](https://github.com/MakerClassCZ/circuitpython-uploader) - VSCode extension to upload libs&apps to CircuitPy-targets.
+* [MP-Agents](https://github.com/Josverl/mp-agents) - AI agents for uPy.
 
 
 
